@@ -1,16 +1,13 @@
-## Hi there 👋
+# pilot (@lawswit)
 
-<!--
-**lawswit/lawswit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web3 security contributor focused on smart-contract review, on-chain data analysis, and security tooling.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Smart-contract review and security tooling
+- On-chain data analysis
+- Building with Solidity, TypeScript, and Go
+
+## Selected work
+
+- [pumpfun-top5-forecast-01](https://github.com/lawswit/pumpfun-top5-forecast-01) — momentum-and-dispersion model over 10-minute market-cap snapshots
