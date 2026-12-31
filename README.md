@@ -16,15 +16,6 @@ Building practical tools for Solana and DeFi data — APIs, indexers, and develo
 - **Developer tooling** — SDKs and utilities that are simple to integrate
 - **Exploration** — Rust and TypeScript across the Solana ecosystem
 
-### Selected work
-
-<div align="center">
-
-<a href="https://github.com/lawswit/pumpfun-api"><img src="assets/card-pumpfun-api.svg" alt="pumpfun-api" width="49%" /></a>
-<a href="https://github.com/lawswit/fherminal"><img src="assets/card-fherminal.svg" alt="fherminal" width="49%" /></a>
-
-</div>
-
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <div align="center">
