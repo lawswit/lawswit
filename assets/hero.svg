@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="on-chain data and tooling">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b1d"/><stop offset=".55" stop-color="#0a1430"/><stop offset="1" stop-color="#120a2e"/></linearGradient>
+<linearGradient id="grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+<radialGradient id="orb1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb2"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".55"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity=".07"/></pattern>
+<clipPath id="clip"><rect width="1200" height="360" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grid)"/>
+<circle r="190" fill="url(#orb1)"><animate attributeName="cx" values="180;300;180" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="70;140;70" dur="11s" repeatCount="indefinite"/></circle>
+<circle r="220" fill="url(#orb2)"><animate attributeName="cx" values="1040;920;1040" dur="16s" repeatCount="indefinite"/><animate attributeName="cy" values="90;30;90" dur="12s" repeatCount="indefinite"/></circle>
+<path d="M0 300 Q150 260 300 300 T600 300 T900 300 T1200 300 T1500 300 V360 H0 Z" fill="url(#grad)" opacity=".18"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0" dur="7s" repeatCount="indefinite"/></path>
+<path d="M0 325 Q150 290 300 325 T600 325 T900 325 T1200 325 T1500 325 V360 H0 Z" fill="url(#grad)" opacity=".28"><animateTransform attributeName="transform" type="translate" values="-300 0;0 0" dur="5s" repeatCount="indefinite"/></path>
+<text x="600" y="138" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-1"><tspan fill="#f8fafc">on-chain data </tspan><tspan fill="url(#grad)">&amp; tooling</tspan></text>
+<text x="600" y="182" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#cbd5e1" letter-spacing="2">APIs · indexers · SDKs · developer utilities</text>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#e2e8f0" text-anchor="middle">
+<text x="600" y="232" opacity="0">Solana / DeFi data<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.333;1" dur="9s" begin="0s" repeatCount="indefinite"/></text>
+<text x="600" y="232" opacity="0">TypeScript SDKs<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.333;1" dur="9s" begin="3s" repeatCount="indefinite"/></text>
+<text x="600" y="232" opacity="0">Rust exploration<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.333;1" dur="9s" begin="6s" repeatCount="indefinite"/></text>
+</g>
+<circle cx="568" cy="266" r="5" fill="#22d3ee"><animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;1;.5" dur="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="266" r="5" fill="#a78bfa"><animate attributeName="r" values="4;7;4" dur="1.8s" begin=".6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;1;.5" dur="1.8s" begin=".6s" repeatCount="indefinite"/></circle>
+<circle cx="632" cy="266" r="5" fill="#34d399"><animate attributeName="r" values="4;7;4" dur="1.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;1;.5" dur="1.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+<rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="url(#grad)" stroke-opacity=".45"/>
+</g>
+</svg>
