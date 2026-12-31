@@ -1,28 +1,34 @@
 <div align="center">
 
-### on-chain data & tooling
+<img src="assets/hero.svg" alt="on-chain data and tooling" width="100%" />
+
+<img src="assets/stack.svg" alt="TypeScript, Rust, Solana, DeFi data" width="82%" />
 
 Building practical tools for Solana and DeFi data — APIs, indexers, and developer utilities.
 
-`TypeScript` · `Rust` · `Solana` · `DeFi data`
-
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
 
-#### Focus
+### Focus
 
 - **On-chain data** — real-time events, token launches, and trading data
 - **Developer tooling** — SDKs and utilities that are simple to integrate
 - **Exploration** — Rust and TypeScript across the Solana ecosystem
 
-#### Selected work
+### Selected work
 
-| Project | Description |
-| --- | --- |
-| [pumpfun-api](https://github.com/lawswit/pumpfun-api) | TypeScript SDK for pump.fun trading, token launches, and real-time events via REST and WebSocket |
-| [fherminal](https://github.com/lawswit/fherminal) | Native macOS app for FHIR healthcare interoperability — local resource viewer, editor, and validator |
+<div align="center">
 
-#### Ask me about
+<a href="https://github.com/lawswit/pumpfun-api"><img src="assets/card-pumpfun-api.svg" alt="pumpfun-api" width="49%" /></a>
+<a href="https://github.com/lawswit/fherminal"><img src="assets/card-fherminal.svg" alt="fherminal" width="49%" /></a>
 
-Solana / DeFi data, TypeScript SDKs, and on-chain tooling.
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<div align="center">
+
+**Ask me about** Solana / DeFi data · TypeScript SDKs · on-chain tooling
+
+</div>
